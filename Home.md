@@ -16,10 +16,13 @@ Ref:https://towardsthecloud.com/install-aws-cdk
 `mkdir lambda-s3-opensearch`
 
 **Step 3**- Create the sample project
+
 `cdk init sample-app --language python`
+
 <img width="548" alt="Screenshot 2023-06-22 at 16 15 29" src="https://github.com/serkansakinmaz/aws-cdk-lambda-s3-opensearch/assets/9808391/0dd35742-e748-4f24-95a2-c5c6462cf38e">
 
 The structure of the project
+
 <img width="442" alt="Screenshot 2023-06-22 at 16 16 35" src="https://github.com/serkansakinmaz/aws-cdk-lambda-s3-opensearch/assets/9808391/fa57fba3-3174-4648-9daa-1de2a01389ca">
 
 

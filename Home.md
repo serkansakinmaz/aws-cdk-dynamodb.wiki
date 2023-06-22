@@ -1,0 +1,25 @@
+Welcome to the aws-cdk-lambda-s3-opensearch wiki!
+Ref:https://towardsthecloud.com/install-aws-cdk
+
+
+**Step 1** - Install CDK on Mac
+ 
+`npm install -g aws-cdk`
+
+**Step 2**- Check whether the CDK installed
+
+`cdk --version`
+
+<img width="351" alt="Screenshot 2023-06-22 at 16 01 54" src="https://github.com/serkansakinmaz/aws-cdk-lambda-s3-opensearch/assets/9808391/3a146259-53a7-4fcf-97e7-2373faa1b54e">
+
+**Step 2**- Create a directory 
+`mkdir lambda-s3-opensearch`
+
+**Step 3**- Create the sample project
+`cdk init sample-app --language python`
+<img width="548" alt="Screenshot 2023-06-22 at 16 15 29" src="https://github.com/serkansakinmaz/aws-cdk-lambda-s3-opensearch/assets/9808391/0dd35742-e748-4f24-95a2-c5c6462cf38e">
+
+The structure of the project
+<img width="442" alt="Screenshot 2023-06-22 at 16 16 35" src="https://github.com/serkansakinmaz/aws-cdk-lambda-s3-opensearch/assets/9808391/fa57fba3-3174-4648-9daa-1de2a01389ca">
+
+

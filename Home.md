@@ -25,4 +25,7 @@ The structure of the project
 
 <img width="442" alt="Screenshot 2023-06-22 at 16 16 35" src="https://github.com/serkansakinmaz/aws-cdk-lambda-s3-opensearch/assets/9808391/fa57fba3-3174-4648-9daa-1de2a01389ca">
 
+**Step 4**- Build the application via following command
+
+`cdk synth`
 

@@ -1,4 +1,4 @@
-Welcome to the aws-cdk-lambda-s3-opensearch wiki!
+Welcome to the aws-cdk-lambda-appsync-s3-dynamodb wiki!
 Ref:https://towardsthecloud.com/install-aws-cdk
 
 
@@ -13,7 +13,7 @@ Ref:https://towardsthecloud.com/install-aws-cdk
 <img width="351" alt="Screenshot 2023-06-22 at 16 01 54" src="https://github.com/serkansakinmaz/aws-cdk-lambda-s3-opensearch/assets/9808391/3a146259-53a7-4fcf-97e7-2373faa1b54e">
 
 **Step 2**- Create a directory 
-`mkdir lambda-s3-opensearch`
+`mkdir lambda-s3-dynamodb`
 
 **Step 3**- Create the sample project
 
@@ -28,4 +28,8 @@ The structure of the project
 **Step 4**- Build the application via following command
 
 `cdk synth`
+
+**Step 4**- Deploy the application via following command
+
+`cdk deploy`
 

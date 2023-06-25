@@ -29,7 +29,7 @@ The structure of the project
 
 `cdk synth`
 
-**Step 4**- Deploy the application via following command
+**Step 5**- Deploy the application via following command
 
 `cdk deploy`
 

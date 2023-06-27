@@ -44,3 +44,5 @@ Step 1 - Create a DynamoDB table
             table_name=table_name,
             partition_key={'name': 'ID', 'type': AttributeType.STRING},
             billing_mode=BillingMode.PAY_PER_REQUEST)
+
+

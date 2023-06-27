@@ -38,9 +38,9 @@ We are going to add a table do DynamoDB to make RUD operations from AppSync
 
 Step 1 - Create a DynamoDB table
 
-`        table = dynamodb.Table(`
-            `self,`
-            `table_name,`
-            `table_name=table_name,`
-            `partition_key={'name': 'ID', 'type': AttributeType.STRING},`
-            `billing_mode=BillingMode.PAY_PER_REQUEST)`
+        table = dynamodb.Table(
+            self,
+            table_name,
+            table_name=table_name,
+            partition_key={'name': 'ID', 'type': AttributeType.STRING},
+            billing_mode=BillingMode.PAY_PER_REQUEST)

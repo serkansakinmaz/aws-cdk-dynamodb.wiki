@@ -45,4 +45,6 @@ Step 1 - Create a DynamoDB table
             partition_key={'name': 'ID', 'type': AttributeType.STRING},
             billing_mode=BillingMode.PAY_PER_REQUEST)
 
+<img width="615" alt="Screenshot 2023-06-28 at 16 52 14" src="https://github.com/serkansakinmaz/aws-cdk-dynamodb/assets/9808391/9f86f15a-266b-49af-8873-5044a4714853">
+
 
